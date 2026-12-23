@@ -201,6 +201,24 @@ export type Database = {
         }
         Relationships: []
       }
+      masterclass_registrations: {
+        Row: {
+          created_at: string
+          email: string
+          id: string
+        }
+        Insert: {
+          created_at?: string
+          email: string
+          id?: string
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          id?: string
+        }
+        Relationships: []
+      }
       livestream_recap_days: {
         Row: {
           day: string

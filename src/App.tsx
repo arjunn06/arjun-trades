@@ -26,6 +26,7 @@ import Testimonials from "./pages/Testimonials";
 // The Arena page carries its own QR and form code, so it ships as its own chunk.
 const Arena = lazy(() => import("./pages/Arena"));
 const InnerCircle = lazy(() => import("./pages/InnerCircle"));
+const Masterclass = lazy(() => import("./pages/Masterclass"));
 
 // Admin, brand and password-reset screens are rarely visited; keep them out of the main bundle.
 const AdminLogin = lazy(() => import("./pages/AdminLogin"));
@@ -64,6 +65,7 @@ const App = () => (
           <Route path="/free-workshop" element={<Workshop />} />
           <Route path="/arena" element={<Arena />} />
           <Route path="/inner-circle" element={<InnerCircle />} />
+          <Route path="/masterclass" element={<Masterclass />} />
           <Route path="/blueprint" element={<Blueprint />} />
           <Route path="/red-pill" element={<RedPill />} />
           <Route path="/red-pill/reviews" element={<RedPillReview />} />
